@@ -25,6 +25,8 @@ apply plugin: 'com.android.library'
 apply plugin: 'kotlin-android'
 
 android {
+    namespace 'com.launchdarkly.launchdarkly_flutter_client_sdk'
+
     compileSdkVersion 30
 
     sourceSets {
